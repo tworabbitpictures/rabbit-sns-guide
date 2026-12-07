@@ -1,0 +1,24 @@
+{
+  "version": "2026-12-08",
+  "note": "여백은 화면 대비 비율(0~1). 9:16 1080x1920 기준. 각 플랫폼 광고 가이드의 안전영역을 따름 (일반 게시물 UI와 비슷하지만 같지는 않음).",
+  "platforms": [
+    { "id": "ig_reels", "name": "인스타그램 릴스", "canvas": [1080, 1920],
+      "top": 0.14, "bottom": 0.35, "left": 0.06, "right": 0.06, "feedCrop": "4:5",
+      "source": "Meta 광고 가이드 (Instagram Reels 광고 사양): 위 14%, 아래 35%, 좌우 6%" },
+    { "id": "ig_stories", "name": "인스타그램 스토리", "canvas": [1080, 1920],
+      "top": 0.14, "bottom": 0.35, "left": 0.06, "right": 0.06,
+      "source": "Meta 광고 가이드: 스토리·릴스 여백 동일" },
+    { "id": "fb_reels", "name": "페이스북 릴스·스토리", "canvas": [1080, 1920],
+      "top": 0.14, "bottom": 0.35, "left": 0.06, "right": 0.06,
+      "source": "Meta 9:16 통합 안전영역 (페이스북·인스타 릴스·스토리 공통)" },
+    { "id": "tiktok", "name": "틱톡", "canvas": [1080, 1920],
+      "top": 0.125, "bottom": 0.34375, "left": 0.1111, "right": 0.1111,
+      "source": "틱톡 In-Feed 광고 안전영역 파일 기준 측정값: 위 240px, 아래 660px, 좌우 120px" },
+    { "id": "yt_shorts", "name": "유튜브 쇼츠", "canvas": [1080, 1920],
+      "top": 0.15, "bottom": 0.35, "left": 0.0444, "right": 0.1778,
+      "source": "Google 세로 동영상 광고 안전영역: 위 288px, 아래 672px, 왼쪽 48px, 오른쪽 192px" },
+    { "id": "all", "name": "전부 공통 (어디 올려도 안전)", "canvas": [1080, 1920],
+      "top": 0.15, "bottom": 0.35, "left": 0.1111, "right": 0.1778,
+      "source": "위 플랫폼들의 여백 중 가장 큰 값만 모은 것" }
+  ]
+}
