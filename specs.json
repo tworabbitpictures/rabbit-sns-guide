@@ -1,6 +1,6 @@
 {
   "version": "2026-12-08",
-  "note": "platforms = 광고 기준 안전영역(공식). organic = 일반 게시물 기준(비공식 실측). labels = 가려지는 곳 설명. formats = 플랫폼별 시퀀스 크기.",
+  "note": "platforms = 광고 기준 안전영역(공식). organic = 일반 게시물 기준(비공식 실측). labels = 가려지는 곳 설명. formats = 플랫폼별 시퀀스 크기. icons = 앱 버튼 위치 미리보기(비슷한 일반 아이콘, 실제 앱 아이콘 아님).",
   "platforms": [
     {
       "id": "ig_reels",
@@ -348,6 +348,80 @@
       "top": "상단 메뉴 · 탭",
       "bottom": "계정명 · 캡션 · 음악 정보",
       "right": "좋아요 · 댓글 · 공유 버튼"
+    }
+  },
+  "icons": {
+    "ig_reels": {
+      "right": [
+        "heart",
+        "message-circle",
+        "repeat-2",
+        "send",
+        "ellipsis",
+        "music"
+      ],
+      "top": [
+        "camera"
+      ],
+      "bottom": "caption"
+    },
+    "ig_stories": {
+      "right": [],
+      "top": [
+        "ellipsis"
+      ],
+      "bottom": "reply",
+      "progress": true
+    },
+    "fb_reels": {
+      "right": [
+        "thumbs-up",
+        "message-circle",
+        "forward",
+        "ellipsis"
+      ],
+      "top": [
+        "search"
+      ],
+      "bottom": "caption"
+    },
+    "tiktok": {
+      "right": [
+        "user-round",
+        "heart",
+        "message-square-more",
+        "bookmark",
+        "forward",
+        "disc-3"
+      ],
+      "top": [
+        "search"
+      ],
+      "bottom": "caption"
+    },
+    "yt_shorts": {
+      "right": [
+        "thumbs-up",
+        "thumbs-down",
+        "message-square-more",
+        "forward",
+        "repeat-2",
+        "disc-3"
+      ],
+      "top": [
+        "search",
+        "ellipsis"
+      ],
+      "bottom": "caption"
+    },
+    "all": {
+      "right": [
+        "heart",
+        "message-circle",
+        "send"
+      ],
+      "top": [],
+      "bottom": "caption"
     }
   }
 }
