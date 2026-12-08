@@ -422,6 +422,52 @@
       ],
       "top": [],
       "bottom": "caption"
+    },
+    "ig_feed45": {
+      "corners": {
+        "bl": "user-round",
+        "br": "volume-x"
+      },
+      "note": "왼쪽 아래 = 사람 태그(태그했을 때), 오른쪽 아래 = 소리 켜기·끄기"
+    },
+    "ig_feed34": {
+      "corners": {
+        "bl": "user-round",
+        "br": "volume-x"
+      },
+      "note": "왼쪽 아래 = 사람 태그(태그했을 때), 오른쪽 아래 = 소리 켜기·끄기"
+    },
+    "ig_feed11": {
+      "corners": {
+        "bl": "user-round",
+        "br": "volume-x"
+      },
+      "note": "왼쪽 아래 = 사람 태그(태그했을 때), 오른쪽 아래 = 소리 켜기·끄기"
+    },
+    "ig_feed191": {
+      "corners": {
+        "bl": "user-round",
+        "br": "volume-x"
+      },
+      "note": "왼쪽 아래 = 사람 태그(태그했을 때), 오른쪽 아래 = 소리 켜기·끄기"
+    },
+    "fb_feed45": {
+      "corners": {
+        "br": "volume-x"
+      },
+      "note": "오른쪽 아래 = 소리 켜기·끄기"
+    },
+    "fb_feed11": {
+      "corners": {
+        "br": "volume-x"
+      },
+      "note": "오른쪽 아래 = 소리 켜기·끄기"
+    },
+    "fb_169": {
+      "corners": {
+        "br": "volume-x"
+      },
+      "note": "오른쪽 아래 = 소리 켜기·끄기"
     }
   }
 }
